@@ -1,0 +1,14 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pytest = "*"
+mytestfunctions = {ref = "main", git = "https://github.com/AshishPatil410/MyTestFunctions.git"}
+
+[dev-packages]
+MyTestFunctions = {editable = true, ref = "main", git = "https://github.com/AshishPatil410/MyTestFunctions.git"}
+
+[requires]
+python_version = "3.13"
